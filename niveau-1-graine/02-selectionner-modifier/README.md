@@ -33,8 +33,10 @@
 
 - Dépliez l'arbre : vous voyez les balises de `index.html`, imbriquées. C'est le **DOM**. Chaque balise est un **nœud** : le `<ul>` est le **parent** des `<li>`, qui sont ses **enfants** et sont **frères** entre eux.
 - Dans la page, la liste de caractéristiques est visible mais le « Conseil » est absent : trouvez-le dans l'onglet Éléments (`<div class="alerte cache" …>`). Quelle classe le cache ?
+Classe = "alerte."
 - Cliquez sur la pastille « En croissance » dans l'arbre : repérez ses attributs `data-etat` et `data-jours`.
 - Dans l'onglet **Console**, tapez `document.querySelector("h1")` puis `Entrée` : la console renvoie l'élément. Tapez `document.querySelectorAll("li")` : combien en trouve-t-elle ?
+1 et  une liste de 5 èl-ments
 
 Complétez ensuite `js/script.js` (les numéros correspondent aux commentaires `TODO`) :
 
