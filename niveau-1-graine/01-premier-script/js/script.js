@@ -40,14 +40,11 @@ document.querySelector("#message-accueil").textContent=messageAcceuil;
 // TODO 4 : créez la date du jour avec new Date(), mettez-la en forme avec
 // toLocaleDateString("fr-FR", { ... }) et écrivez-la dans #date-du-jour.
 const aujourdhui = new Date();
-
-document.querySelector("#date-du-jour").textContent=aujourdhui.toLocaleDateString("fr-FR", {
-    weekday : "long", day : "numeric", month :
-    "long", year : "numeric"});
+document.querySelector("#date-du-jour").textContent=aujourdhui.toLocaleDateString("fr-FR", { weekday : "long", day : "numeric", month :"long", year : "numeric", hour : "numeric", minute : "numeric", second : "numeric"});
 
 // ===== ÉTAPE 5 : COMPTER LES JOURS AVANT LA RÉCOLTE =====
 // La date de la récolte vous est fournie (le 15 décembre 2026, à minuit).
-const dateRecolte = new Date("2026-12-15T00:00:00");
+const dateRecolte = new Date("2026-11-15T00:00:00");
 
 
 // TODO 5 : écrivez la fonction joursAvant(dateCible) qui renvoie le nombre
@@ -65,16 +62,30 @@ const joursRestants = joursAvant(dateRecolte);
 console.log("Jours restants :", joursRestants);
 
 document.querySelector("#jours-restants").textContent=joursRestants;
+if(joursRestants<0){
+    document.querySelector("#jours-restants").textContent=0
+}
 
 
 // ===== ÉTAPE 6 : DES MESSAGES SELON LA SITUATION =====
 // TODO 6 : avec if / else if / else, écrivez dans #message-recolte un
 // message adapté, et mettez « jour » ou « jours » dans #unite-jours.
-
+if(joursRestants>7){
+    document.querySelector("#message-recolte").textContent= "Il reste du temps : continuez l'arrosage et le désgerbage.";
+}
+else if(joursRestants>=1 & joursRestants>=7){
+   document.querySelector("#message-recolte").textContent= "C'est bientôt ! Péparez les caisses et les couteux.";
+}
+else if(joursRestants === 0){
+    document.querySelector("#message-recolte").textContent= "Cest aujourd'hui : à la récolte."
+}
+else{document.querySelector("#message-recolte").textContent="La date est passé : la récolte est terminée."}
 
 // ===== ÉTAPES 7 ET 8 : ERREURS ET POINTS D'ARRÊT =====
 // TODO 7 : provoquez volontairement deux erreurs, lisez-les dans la
 // console, puis corrigez-les (voir le README).
+
+
 // TODO 8 : aucun code ici — posez un point d'arrêt dans l'onglet « Sources »
 // (voir le README).
 
