@@ -44,6 +44,7 @@ Complétez ensuite `js/script.js` (les numéros correspondent aux commentaires `
    - `const titreFiche = document.querySelector("#titre-fiche");` : le sélecteur est **le même qu'en CSS** (`#` pour un `id`, `.` pour une classe). `querySelector` renvoie le **premier** élément trouvé.
    - Affichez `titreFiche` avec `console.log` : la console montre l'élément (survolez-le : il se surligne dans la page).
    - Changez son texte : `titreFiche.textContent = "La tomate cerise";`. Rechargez la page : que se passe-t-il ?
+   la tomate a été remplacé par la tomate cérise.
 2. **Sélectionner plusieurs éléments.**
    - `const caracteristiques = document.querySelectorAll(".caracteristiques li");` renvoie une **NodeList** (une liste d'éléments).
    - Affichez `caracteristiques.length` avec un gabarit : `` `Il y a ${caracteristiques.length} caractéristiques` ``.

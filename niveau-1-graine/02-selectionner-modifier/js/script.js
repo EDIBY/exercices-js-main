@@ -7,7 +7,9 @@
 // TODO 1 : sélectionnez le titre de la fiche (#titre-fiche) avec
 // document.querySelector, rangez-le dans une constante, affichez-le avec
 // console.log, puis changez son texte avec textContent.
-
+const titreFiche = document.querySelector("#titre-fiche")
+console.log(titreFiche)
+titreFiche.textContent="La tomate cerise"
 
 // ===== ÉTAPE 2 : SÉLECTIONNER PLUSIEURS ÉLÉMENTS =====
 // TODO 2 : sélectionnez tous les <li> de la liste des caractéristiques avec
