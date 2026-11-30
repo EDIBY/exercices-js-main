@@ -8,13 +8,25 @@
 // ===== ÉTAPE 1 : PARLER À LA CONSOLE =====
 // TODO 1 : affichez un message avec console.log(), puis un avertissement
 // avec console.warn() et une erreur avec console.error().
-console.log("Bonjour depuis le script de la ferme-école !")
+console.log("Bonjour depuis le script de la ferme-école !");
+console.warn("Reviser le code");
+console.error("Erreur dans le code");
 
 // ===== ÉTAPE 2 : DES VARIABLES =====
 // TODO 2 : déclarez nomFerme (texte), nombreApprenants (nombre) et
 // recolteTerminee (booléen) avec const. Affichez leur type avec typeof.
 // Puis déclarez compteur avec let, augmentez-le de 1 et affichez-le.
 
+const nonFerme = "Ferme-ecole des Trois Collines";
+const nombreApprenants = 24;
+const recolteTerminnee = false;
+console.log(typeof nonFerme);
+console.log(typeof nombreApprenants);
+console.log(typeof recolteTerminnee);
+let compteur = 0;
+compteur = compteur +1;
+console.log(compteur);
+nonFerme = "Ferme Jovial"
 
 // ===== ÉTAPE 3 : UN MESSAGE D'ACCUEIL =====
 // TODO 3 : fabriquez une phrase avec un gabarit (accents graves) qui
