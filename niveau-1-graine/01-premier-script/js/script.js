@@ -8,6 +8,7 @@
 // ===== ÉTAPE 1 : PARLER À LA CONSOLE =====
 // TODO 1 : affichez un message avec console.log(), puis un avertissement
 // avec console.warn() et une erreur avec console.error().
+
 console.log("Bonjour depuis le script de la ferme-école !");
 console.warn("Reviser le code");
 console.error("Erreur dans le code");
@@ -27,12 +28,13 @@ let compteur = 0;
 compteur = compteur +1;
 console.log(compteur);
 
-
 // ===== ÉTAPE 3 : UN MESSAGE D'ACCUEIL =====
 // TODO 3 : fabriquez une phrase avec un gabarit (accents graves) qui
 // utilise nomFerme et nombreApprenants, puis écrivez-la dans la page :
 //   document.querySelector("#message-accueil").textContent = ...
 
+const messageAcceuil = `Bienvenue à la ${nonFerme} : ${nombreApprenants} apprenants sont inscrits cette saison`;
+document.querySelector("#message-accueil").textContent=messageAcceuil;
 
 // ===== ÉTAPE 4 : LA DATE DU JOUR =====
 // TODO 4 : créez la date du jour avec new Date(), mettez-la en forme avec
