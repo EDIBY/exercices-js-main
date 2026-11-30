@@ -43,7 +43,7 @@ const aujourdhui = new Date();
 aujourdhui.toLocaleDateString("fr-FR", {
     weekday : "long", day : "numeric", month :
     "long", year : "numeric"})
-document.querySelector("#date-du-jour").textContent=aujourdhui
+document.querySelector("#date-du-jour").textContent=aujourdhui;
 
 // ===== ÉTAPE 5 : COMPTER LES JOURS AVANT LA RÉCOLTE =====
 // La date de la récolte vous est fournie (le 15 décembre 2026, à minuit).
@@ -53,6 +53,18 @@ const dateRecolte = new Date("2026-12-15T00:00:00");
 // TODO 5 : écrivez la fonction joursAvant(dateCible) qui renvoie le nombre
 // de jours (entier) entre maintenant et dateCible, puis affichez le résultat
 // dans #jours-restants.
+function joursAvant(dateCible){
+    const maintenant = new Date;
+    const difference = dateCible - maintenant;
+    const MILLISECONDES_PAR_JOUR = 24*60*60*1000
+    return Math.ceil(difference/MILLISECONDES_PAR_JOUR);
+}
+
+const joursRestants = joursAvant(dateRecolte);
+
+console.log("Jours restants :", joursRestants);
+
+document.querySelector("#jours-restants").textContent=joursRestants;
 
 
 // ===== ÉTAPE 6 : DES MESSAGES SELON LA SITUATION =====
