@@ -59,7 +59,9 @@ Complétez ensuite `js/script.js` (les numéros correspondent aux commentaires `
 2. **Des variables.**
    - Avec `const`, déclarez `nomFerme` (le texte `"Ferme-école des Trois Collines"`), `nombreApprenants` (un nombre, par exemple `24`) et `recolteTerminee` (le booléen `false`).
    - Affichez le **type** de chacune avec `console.log(typeof nomFerme);` (et les deux autres). Vous devez voir `string`, `number`, `boolean`.
-   - Avec `let`, déclarez `compteur` à `0`, ajoutez-lui `1` (`compteur = compteur + 1;`) et affichez-le. Puis essayez de modifier `nomFerme` : que dit la console ? Supprimez cet essai.
+   - Avec `let`, déclarez `compteur` à `0`, ajoutez-lui `1` (`compteur = compteur + 1;`) et affichez-le. Puis essayez de modifier `nomFerme` : que dit la console ? 
+   Erreur trouvée, assignement d'une valeur à une va riable constante à script.js ligne 29.
+   Supprimez cet essai.
 3. **Un message d'accueil.** Fabriquez, dans une variable `messageAccueil`, une phrase avec un **gabarit** entre accents graves (`` ` ``) : `` `Bienvenue à la ${nomFerme} : ${nombreApprenants} apprenants sont inscrits cette saison.` ``. Écrivez-la dans la page avec `document.querySelector("#message-accueil").textContent = messageAccueil;` (le sens de cette ligne sera expliqué à l'exercice 02 : pour l'instant, recopiez-la en remplaçant la valeur à droite du `=`).
 4. **La date du jour.** `const aujourdhui = new Date();` donne la date et l'heure de l'ordinateur. Mettez-la en forme avec `aujourdhui.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long", year: "numeric" })` et écrivez le résultat dans l'élément `#date-du-jour` (même méthode qu'à l'étape 3).
 5. **Compter les jours avant la récolte.** `dateRecolte` (le 15 décembre 2026) est déjà déclarée.

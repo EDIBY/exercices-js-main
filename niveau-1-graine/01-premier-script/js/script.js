@@ -26,7 +26,7 @@ console.log(typeof recolteTerminnee);
 let compteur = 0;
 compteur = compteur +1;
 console.log(compteur);
-nonFerme = "Ferme Jovial"
+
 
 // ===== ÉTAPE 3 : UN MESSAGE D'ACCUEIL =====
 // TODO 3 : fabriquez une phrase avec un gabarit (accents graves) qui
