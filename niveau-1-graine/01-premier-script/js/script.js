@@ -40,10 +40,10 @@ document.querySelector("#message-accueil").textContent=messageAcceuil;
 // TODO 4 : créez la date du jour avec new Date(), mettez-la en forme avec
 // toLocaleDateString("fr-FR", { ... }) et écrivez-la dans #date-du-jour.
 const aujourdhui = new Date();
-aujourdhui.toLocaleDateString("fr-FR", {
+
+document.querySelector("#date-du-jour").textContent=aujourdhui.toLocaleDateString("fr-FR", {
     weekday : "long", day : "numeric", month :
-    "long", year : "numeric"})
-document.querySelector("#date-du-jour").textContent=aujourdhui;
+    "long", year : "numeric"});
 
 // ===== ÉTAPE 5 : COMPTER LES JOURS AVANT LA RÉCOLTE =====
 // La date de la récolte vous est fournie (le 15 décembre 2026, à minuit).
