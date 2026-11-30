@@ -33,17 +33,22 @@ console.log(compteur);
 // utilise nomFerme et nombreApprenants, puis écrivez-la dans la page :
 //   document.querySelector("#message-accueil").textContent = ...
 
-const messageAcceuil = `Bienvenue à la ${nonFerme} : ${nombreApprenants} apprenants sont inscrits cette saison`;
+const messageAcceuil = `Bienvenue à la ${nonFerme} : ${nombreApprenants} apprenants sont inscrits cette saison.`;
 document.querySelector("#message-accueil").textContent=messageAcceuil;
 
 // ===== ÉTAPE 4 : LA DATE DU JOUR =====
 // TODO 4 : créez la date du jour avec new Date(), mettez-la en forme avec
 // toLocaleDateString("fr-FR", { ... }) et écrivez-la dans #date-du-jour.
-
+const aujourdhui = new Date();
+aujourdhui.toLocaleDateString("fr-FR", {
+    weekday : "long", day : "numeric", month :
+    "long", year : "numeric"})
+document.querySelector("#date-du-jour").textContent=aujourdhui
 
 // ===== ÉTAPE 5 : COMPTER LES JOURS AVANT LA RÉCOLTE =====
 // La date de la récolte vous est fournie (le 15 décembre 2026, à minuit).
 const dateRecolte = new Date("2026-12-15T00:00:00");
+
 
 // TODO 5 : écrivez la fonction joursAvant(dateCible) qui renvoie le nombre
 // de jours (entier) entre maintenant et dateCible, puis affichez le résultat
