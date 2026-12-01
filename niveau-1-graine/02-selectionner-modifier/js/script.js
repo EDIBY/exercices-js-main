@@ -43,22 +43,24 @@ console.log(element.classList.contains("mise-en-avant"));
 const fresh = document.querySelector("#photo-plante");
 console.log(fresh.getAttribute("alt"));
 
-fresh.setAttribute("alt", "une belle tomate rouge")
-console.log(fresh.getAttribute("alt"))
+fresh.setAttribute("alt", "une belle tomate rouge");
+console.log(fresh.getAttribute("alt"));
 
 const Evelyne = document.querySelector("#lien-source")
-Evelyne.setAttribute("href", "https://fr.wikipedia.org/wiki/Tomate")
-Evelyne.setAttribute("target", "_blank")
-Evelyne.setAttribute("rel", "noopener noreferrer")
+Evelyne.setAttribute("href", "https://fr.wikipedia.org/wiki/Tomate");
+Evelyne.setAttribute("target", "_blank");
+Evelyne.setAttribute("rel", "noopener noreferrer");
 
-const osmose=document.querySelector("#pastille-etat")
-console.log(osmose.dataset.etat)
-console.log(osmose.dataset.jours)
+const osmose=document.querySelector("#pastille-etat");
+console.log(osmose.dataset.etat);
+console.log(osmose.dataset.jours);
 
 // ===== ÉTAPE 5 : STYLE EN LIGNE OU CLASSE ? =====
 // TODO 5 : essayez element.style.border sur la photo, observez le résultat
 // dans F12, puis remplacez-le par la classe .contour.
+const photo = document.querySelector("#photo-plante");
 
+photo.style.border = "4px solid green"
 
 // ===== ÉTAPE 6 : NAVIGUER DANS L'ARBRE =====
 // TODO 6 : à partir d'un <li>, retrouvez son parent, ses frères et la
