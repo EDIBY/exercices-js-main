@@ -26,20 +26,34 @@ caracteristiques.forEach(function(carateristique, index){
 // ===== ÉTAPE 3 : LES CLASSES =====
 // TODO 3 : avec classList, mettez le premier <li> en avant, affichez le
 // conseil caché (#conseil), puis testez toggle et contains.
-caracteristiques[0].classList.add("mise-en-avant");
+const element = caracteristiques[0];
+element.classList.add("mise-en-avant");
 
 document.querySelector("#conseil").classList.remove("cache");
 
-caracteristiques[0].classList.toggle("mise-en-avant");
-caracteristiques[0].classList.toggle("mise-en-avant");
+element.classList.toggle("mise-en-avant");
+element.classList.toggle("mise-en-avant");
 
-console.log(caracteristiques[0].classList.contains("mise-en-avant"));
+console.log(element.classList.contains("mise-en-avant"));
 
 
 // ===== ÉTAPE 4 : LES ATTRIBUTS ET L(ES DONNÉES =====
 // TODO 4 : corrigez l'attribut alt de la photo, changez le lien, puis lisez
 // et modifiez les attributs data-* de la pastille avec dataset.
+const fresh = document.querySelector("#photo-plante");
+console.log(fresh.getAttribute("alt"));
 
+fresh.setAttribute("alt", "une belle tomate rouge")
+console.log(fresh.getAttribute("alt"))
+
+const Evelyne = document.querySelector("#lien-source")
+Evelyne.setAttribute("href", "https://fr.wikipedia.org/wiki/Tomate")
+Evelyne.setAttribute("target", "_blank")
+Evelyne.setAttribute("rel", "noopener noreferrer")
+
+const osmose=document.querySelector("#pastille-etat")
+console.log(osmose.dataset.etat)
+console.log(osmose.dataset.jours)
 
 // ===== ÉTAPE 5 : STYLE EN LIGNE OU CLASSE ? =====
 // TODO 5 : essayez element.style.border sur la photo, observez le résultat
