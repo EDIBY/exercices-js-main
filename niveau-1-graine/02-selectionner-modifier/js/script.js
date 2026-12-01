@@ -7,21 +7,36 @@
 // TODO 1 : sélectionnez le titre de la fiche (#titre-fiche) avec
 // document.querySelector, rangez-le dans une constante, affichez-le avec
 // console.log, puis changez son texte avec textContent.
-const titreFiche = document.querySelector("#titre-fiche")
-console.log(titreFiche)
-titreFiche.textContent="La tomate cerise"
+const titreFiche = document.querySelector("#titre-fiche");
+console.log(titreFiche);
+titreFiche.textContent="La tomate cerise";
 
 // ===== ÉTAPE 2 : SÉLECTIONNER PLUSIEURS ÉLÉMENTS =====
 // TODO 2 : sélectionnez tous les <li> de la liste des caractéristiques avec
 // querySelectorAll, affichez leur nombre, puis parcourez-les avec forEach.
+const caracteristiques = document.querySelectorAll(".caracteristiques li");
 
+console.log(`Il y a ${caracteristiques.length} caratéristiques`);
+
+caracteristiques.forEach(function(carateristique, index){
+    console.log(index);
+    console.log(carateristique)
+});
 
 // ===== ÉTAPE 3 : LES CLASSES =====
 // TODO 3 : avec classList, mettez le premier <li> en avant, affichez le
 // conseil caché (#conseil), puis testez toggle et contains.
+caracteristiques[0].classList.add("mise-en-avant");
+
+document.querySelector("#conseil").classList.remove("cache");
+
+caracteristiques[0].classList.toggle("mise-en-avant");
+caracteristiques[0].classList.toggle("mise-en-avant");
+
+console.log(caracteristiques[0].classList.contains("mise-en-avant"));
 
 
-// ===== ÉTAPE 4 : LES ATTRIBUTS ET LES DONNÉES =====
+// ===== ÉTAPE 4 : LES ATTRIBUTS ET L(ES DONNÉES =====
 // TODO 4 : corrigez l'attribut alt de la photo, changez le lien, puis lisez
 // et modifiez les attributs data-* de la pastille avec dataset.
 
