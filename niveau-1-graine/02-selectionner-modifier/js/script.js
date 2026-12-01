@@ -65,10 +65,13 @@ photo.classList.add("contour")
 // TODO 6 : à partir d'un <li>, retrouvez son parent, ses frères et la
 // section qui le contient, puis écrivez le nombre de caractéristiques
 // dans #nb-caracteristiques.
-console.log(element.parentElement)
-console.log(element.children.length)
-console.log(element.nextElementSibling)
-console.log(element.closest("article"))
+const parent = element.parentElement;
+console.log(parent);
+console.log(parent.children.length);
+console.log(element.nextElementSibling);
+console.log(element.closest("article"));
+
+document.querySelector("#nb-caracteristiques").textContent=`Nombre de caractéristiques : ${parent.children.length}`;
 
 // ===== ÉTAPE 7 : LA PASTILLE D'ÉTAT =====
 // TODO 7 : lisez le nombre de jours dans data-jours, convertissez-le en
