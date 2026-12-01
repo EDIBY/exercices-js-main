@@ -59,8 +59,7 @@ console.log(osmose.dataset.jours);
 // TODO 5 : essayez element.style.border sur la photo, observez le résultat
 // dans F12, puis remplacez-le par la classe .contour.
 const photo = document.querySelector("#photo-plante");
-
-photo.style.border = "4px solid green"
+photo.classList.add("contour")
 
 // ===== ÉTAPE 6 : NAVIGUER DANS L'ARBRE =====
 // TODO 6 : à partir d'un <li>, retrouvez son parent, ses frères et la
