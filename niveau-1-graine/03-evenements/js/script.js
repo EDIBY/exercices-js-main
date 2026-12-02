@@ -40,6 +40,10 @@ boutonEtapes.addEventListener("click", function (){
 // TODO 2 : écoutez le clic sur toute la fiche et affichez dans la console
 // evenement.target et evenement.currentTarget. Que remarquez-vous ?
 
+fiche.addEventListener("click", function (evenement){
+    console.log("target:", evenement.target.tagName);
+    console.log("currentTarget:", evenement.currentTarget.tagName);
+})
 
 // ===== ÉTAPE 3 : TAILLE DU TEXTE =====
 // TODO 3 : boutons A− et A+ : faites évoluer une variable niveauTaille
