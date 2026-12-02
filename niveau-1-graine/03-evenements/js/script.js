@@ -30,7 +30,8 @@ const texteAstuce = document.querySelector("#texte-astuce");
 boutonEtapes.addEventListener("click", function (){
     const estMasque = listeEtapes.classList.toggle("cache");
     console.log(estMasque);
-    boutonEtapes.setAttribute("aria-expanded", String(!estMasque))
+    boutonEtapes.setAttribute("aria-expanded", String(!estMasque));
+    boutonEtapes.textContent = estMasque ? "Afficher les étapes" : "Masquer les étapes"
 });
 
 
