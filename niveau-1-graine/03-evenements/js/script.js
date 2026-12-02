@@ -27,6 +27,13 @@ const texteAstuce = document.querySelector("#texte-astuce");
 // TODO 1 : au clic sur boutonEtapes, basculez la classe « cache » de
 // listeEtapes, mettez à jour aria-expanded et le texte du bouton.
 
+boutonEtapes.addEventListener("click", function (){
+    const estMasque = listeEtapes.classList.toggle("cache");
+    console.log(estMasque);
+    boutonEtapes.setAttribute("aria-expanded", String(!estMasque))
+});
+
+
 
 // ===== ÉTAPE 2 : L'OBJET ÉVÉNEMENT =====
 // TODO 2 : écoutez le clic sur toute la fiche et affichez dans la console
