@@ -76,6 +76,24 @@ document.querySelector("#nb-caracteristiques").textContent=`Nombre de caractéri
 // ===== ÉTAPE 7 : LA PASTILLE D'ÉTAT =====
 // TODO 7 : lisez le nombre de jours dans data-jours, convertissez-le en
 // nombre et mettez à jour le texte et data-etat de la pastille.
+const midi = osmose.dataset.jours;
+
+
+const conversion = Number(midi);
+
+console.log(conversion);
+
+if(midi <= 0){
+    osmose.textContent ="Prête à acceuillir";
+    osmose.dataset.etat ="pret";
+}else if(midi>= 1 && midi<=7){
+    osmose.textContent ="Récolte dans N jours";
+    osmose.dataset.etat="bientot"
+}else{
+    osmose.textContent ="En croissance";
+    osmose.dataset.etat="en-croissance";
+}
+
 
 
 // ===== ÉTAPE 8 : TEXTE OU HTML ? ET SI L'ÉLÉMENT N'EXISTE PAS ? =====
